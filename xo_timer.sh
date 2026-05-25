@@ -14,7 +14,7 @@ echo -e "${BOLD_RED}       ❌  AFTER HOURS POMODORO TIMER  ❌       ${RESET}"
 echo -e "${RED}=================================================${RESET}"
 echo ""
 
-# Ask the user for input with a red-tinted prompt
+# Ask the user for input 
 echo -e "${DARK_GRAY}→ Enter countdown time in seconds...${RESET}"
 read -p "⏱️ : " COUNT
 
@@ -38,7 +38,6 @@ echo -e "${RED}Entering the dawn...${RESET}"
 sleep 1
 clear
 
-# Giant Red ASCII Text Art Celebration Banner
 echo -e "${BOLD_RED}"
 echo "========================================================"
 echo "  ____ _____  _    ____  ____   ______   __ _ _ _ _ _ "
@@ -55,5 +54,4 @@ echo -e "${RESET}"
 echo -e "${DARK_GRAY}            XOTWOD • Hurry Up Tomorrow                  ${RESET}"
 echo ""
 
-# Trigger system bell sound
 echo -e "\a"
